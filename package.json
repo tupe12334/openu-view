@@ -1,0 +1,7 @@
+{
+  "name": "openu-view",
+  "private": true,
+  "devDependencies": {
+    "block-no-verify": "^1.3.0"
+  }
+}
