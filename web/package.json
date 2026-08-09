@@ -1,0 +1,12 @@
+{
+  "name": "openu-view-web",
+  "private": true,
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-agent": "^3.1.0",
+    "globals": "^16.0.0"
+  }
+}
