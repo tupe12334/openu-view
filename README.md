@@ -27,3 +27,7 @@ No build step. Serve the `web/` directory with any static file server, e.g.:
 ```bash
 npx serve web
 ```
+
+## See also
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops. Another project by the same author.
